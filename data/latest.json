@@ -1,5 +1,5 @@
 {
-  "snapshot_ts": "2026-11-28T05:42:27Z",
+  "snapshot_ts": "2026-11-28T16:31:44Z",
   "focus_sport_family": "football",
   "include_baseball": false,
   "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2026-11-28/normalized.jsonl",
@@ -13,7 +13,7 @@
   "watched_markets": [
     {
       "watch_rank": 1,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-mia-den-2026-12-06-1",
       "ticker": "sports-nfl-nfl-mia-den-2026-12-06-1",
@@ -22,16 +22,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-mia-den-2026-12-06-1",
-      "yes_mid": 0.9,
+      "yes_mid": 0.88,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-06T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 90c."
+      "watch_reason": "Polymarket live NFL game market, current yes 88c."
     },
     {
       "watch_rank": 2,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-mia-den-2026-12-06-0",
       "ticker": "sports-nfl-nfl-mia-den-2026-12-06-0",
@@ -40,16 +40,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-mia-den-2026-12-06-0",
-      "yes_mid": 0.12,
+      "yes_mid": 0.15,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-06T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 12c."
+      "watch_reason": "Polymarket live NFL game market, current yes 15c."
     },
     {
       "watch_rank": 3,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-was-ten-2026-12-06-1",
       "ticker": "sports-nfl-nfl-was-ten-2026-12-06-1",
@@ -67,7 +67,7 @@
     },
     {
       "watch_rank": 4,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-was-ten-2026-12-06-0",
       "ticker": "sports-nfl-nfl-was-ten-2026-12-06-0",
@@ -85,7 +85,7 @@
     },
     {
       "watch_rank": 5,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-cin-cle-2026-12-06-1",
       "ticker": "sports-nfl-nfl-cin-cle-2026-12-06-1",
@@ -103,7 +103,7 @@
     },
     {
       "watch_rank": 6,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-cin-cle-2026-12-06-0",
       "ticker": "sports-nfl-nfl-cin-cle-2026-12-06-0",
@@ -121,7 +121,7 @@
     },
     {
       "watch_rank": 7,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-lac-tb-2026-12-06-1",
       "ticker": "sports-nfl-nfl-lac-tb-2026-12-06-1",
@@ -130,16 +130,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-lac-tb-2026-12-06-1",
-      "yes_mid": 0.73,
+      "yes_mid": 0.71,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-06T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 73c."
+      "watch_reason": "Polymarket live NFL game market, current yes 71c."
     },
     {
       "watch_rank": 8,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-lac-tb-2026-12-06-0",
       "ticker": "sports-nfl-nfl-lac-tb-2026-12-06-0",
@@ -148,42 +148,42 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-lac-tb-2026-12-06-0",
-      "yes_mid": 0.3,
+      "yes_mid": 0.31,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-06T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 30c."
+      "watch_reason": "Polymarket live NFL game market, current yes 31c."
     },
     {
       "watch_rank": 9,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
-      "market_id": "poly-us-sports-nfl-nfl-det-atl-2026-12-06-1",
-      "ticker": "sports-nfl-nfl-det-atl-2026-12-06-1",
-      "title": "Will ATL Falcons win the DET Lions vs ATL Falcons Pro Football game? | ATL Falcons",
+      "market_id": "poly-us-sports-nfl-nfl-gb-no-2026-12-06-1",
+      "ticker": "sports-nfl-nfl-gb-no-2026-12-06-1",
+      "title": "Will NO Saints win the GB Packers vs NO Saints Pro Football game? | NO Saints",
       "league": "nfl",
       "sport_family": "football",
       "series_ticker": null,
-      "event_ticker": "sports-nfl-nfl-det-atl-2026-12-06-1",
-      "yes_mid": 0.32,
+      "event_ticker": "sports-nfl-nfl-gb-no-2026-12-06-1",
+      "yes_mid": 0.33,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-06T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 32c."
+      "watch_reason": "Polymarket live NFL game market, current yes 33c."
     },
     {
       "watch_rank": 10,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
-      "market_id": "poly-us-sports-nfl-nfl-det-atl-2026-12-06-0",
-      "ticker": "sports-nfl-nfl-det-atl-2026-12-06-0",
-      "title": "Will DET Lions win the DET Lions vs ATL Falcons Pro Football game? | DET Lions",
+      "market_id": "poly-us-sports-nfl-nfl-gb-no-2026-12-06-0",
+      "ticker": "sports-nfl-nfl-gb-no-2026-12-06-0",
+      "title": "Will GB Packers win the GB Packers vs NO Saints Pro Football game? | GB Packers",
       "league": "nfl",
       "sport_family": "football",
       "series_ticker": null,
-      "event_ticker": "sports-nfl-nfl-det-atl-2026-12-06-0",
+      "event_ticker": "sports-nfl-nfl-gb-no-2026-12-06-0",
       "yes_mid": 0.69,
       "volume": null,
       "liquidity": null,
@@ -195,7 +195,7 @@
   "watched_markets_nfl": [
     {
       "watch_rank": 1,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-mia-den-2026-12-06-1",
       "ticker": "sports-nfl-nfl-mia-den-2026-12-06-1",
@@ -204,16 +204,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-mia-den-2026-12-06-1",
-      "yes_mid": 0.9,
+      "yes_mid": 0.88,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-06T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 90c."
+      "watch_reason": "Polymarket live NFL game market, current yes 88c."
     },
     {
       "watch_rank": 2,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-mia-den-2026-12-06-0",
       "ticker": "sports-nfl-nfl-mia-den-2026-12-06-0",
@@ -222,16 +222,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-mia-den-2026-12-06-0",
-      "yes_mid": 0.12,
+      "yes_mid": 0.15,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-06T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 12c."
+      "watch_reason": "Polymarket live NFL game market, current yes 15c."
     },
     {
       "watch_rank": 3,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-was-ten-2026-12-06-1",
       "ticker": "sports-nfl-nfl-was-ten-2026-12-06-1",
@@ -249,7 +249,7 @@
     },
     {
       "watch_rank": 4,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-was-ten-2026-12-06-0",
       "ticker": "sports-nfl-nfl-was-ten-2026-12-06-0",
@@ -267,7 +267,7 @@
     },
     {
       "watch_rank": 5,
-      "snapshot_ts": "2026-11-28T05:42:05Z",
+      "snapshot_ts": "2026-11-28T16:31:19Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-cin-cle-2026-12-06-1",
       "ticker": "sports-nfl-nfl-cin-cle-2026-12-06-1",
