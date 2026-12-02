@@ -1,5 +1,5 @@
 {
-  "snapshot_ts": "2026-12-02T06:46:05Z",
+  "snapshot_ts": "2026-12-02T13:25:54Z",
   "focus_sport_family": "football",
   "include_baseball": false,
   "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2026-12-02/normalized.jsonl",
@@ -13,7 +13,7 @@
   "watched_markets": [
     {
       "watch_rank": 1,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-min-ne-2026-12-10-1",
       "ticker": "sports-nfl-nfl-min-ne-2026-12-10-1",
@@ -31,7 +31,7 @@
     },
     {
       "watch_rank": 2,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-min-ne-2026-12-10-0",
       "ticker": "sports-nfl-nfl-min-ne-2026-12-10-0",
@@ -49,7 +49,7 @@
     },
     {
       "watch_rank": 3,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-navy-army-2026-12-12-1",
       "ticker": "sports-cfb-cfb-navy-army-2026-12-12-1",
@@ -67,7 +67,7 @@
     },
     {
       "watch_rank": 4,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-navy-army-2026-12-12-0",
       "ticker": "sports-cfb-cfb-navy-army-2026-12-12-0",
@@ -76,16 +76,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-cfb-cfb-navy-army-2026-12-12-0",
-      "yes_mid": 0.5,
+      "yes_mid": 0.48,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-12T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NCAAF game market, current yes 50c."
+      "watch_reason": "Polymarket live NCAAF game market, current yes 48c."
     },
     {
       "watch_rank": 5,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-den-nyj-2026-12-13-1",
       "ticker": "sports-nfl-nfl-den-nyj-2026-12-13-1",
@@ -103,7 +103,7 @@
     },
     {
       "watch_rank": 6,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-den-nyj-2026-12-13-0",
       "ticker": "sports-nfl-nfl-den-nyj-2026-12-13-0",
@@ -112,52 +112,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-den-nyj-2026-12-13-0",
-      "yes_mid": 0.64,
+      "yes_mid": 0.62,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-13T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 64c."
+      "watch_reason": "Polymarket live NFL game market, current yes 62c."
     },
     {
       "watch_rank": 7,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
-      "venue": "polymarket",
-      "market_id": "poly-us-sports-nfl-nfl-chi-mia-2026-12-13-1",
-      "ticker": "sports-nfl-nfl-chi-mia-2026-12-13-1",
-      "title": "Will MIA Dolphins win the CHI Bears vs MIA Dolphins Pro Football game? | MIA Dolphins",
-      "league": "nfl",
-      "sport_family": "football",
-      "series_ticker": null,
-      "event_ticker": "sports-nfl-nfl-chi-mia-2026-12-13-1",
-      "yes_mid": 0.08,
-      "volume": null,
-      "liquidity": null,
-      "close_time": "2026-12-13T00:00:00Z",
-      "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 8c."
-    },
-    {
-      "watch_rank": 8,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
-      "venue": "polymarket",
-      "market_id": "poly-us-sports-nfl-nfl-chi-mia-2026-12-13-0",
-      "ticker": "sports-nfl-nfl-chi-mia-2026-12-13-0",
-      "title": "Will CHI Bears win the CHI Bears vs MIA Dolphins Pro Football game? | CHI Bears",
-      "league": "nfl",
-      "sport_family": "football",
-      "series_ticker": null,
-      "event_ticker": "sports-nfl-nfl-chi-mia-2026-12-13-0",
-      "yes_mid": 0.93,
-      "volume": null,
-      "liquidity": null,
-      "close_time": "2026-12-13T00:00:00Z",
-      "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 93c."
-    },
-    {
-      "watch_rank": 9,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-kc-cin-2026-12-13-1",
       "ticker": "sports-nfl-nfl-kc-cin-2026-12-13-1",
@@ -174,8 +138,8 @@
       "watch_reason": "Polymarket live NFL game market, current yes 52c."
     },
     {
-      "watch_rank": 10,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "watch_rank": 8,
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-kc-cin-2026-12-13-0",
       "ticker": "sports-nfl-nfl-kc-cin-2026-12-13-0",
@@ -184,18 +148,54 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-kc-cin-2026-12-13-0",
-      "yes_mid": 0.5,
+      "yes_mid": 0.49,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-13T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 50c."
+      "watch_reason": "Polymarket live NFL game market, current yes 49c."
+    },
+    {
+      "watch_rank": 9,
+      "snapshot_ts": "2026-12-02T13:25:38Z",
+      "venue": "polymarket",
+      "market_id": "poly-us-sports-nfl-nfl-chi-mia-2026-12-13-1",
+      "ticker": "sports-nfl-nfl-chi-mia-2026-12-13-1",
+      "title": "Will MIA Dolphins win the CHI Bears vs MIA Dolphins Pro Football game? | MIA Dolphins",
+      "league": "nfl",
+      "sport_family": "football",
+      "series_ticker": null,
+      "event_ticker": "sports-nfl-nfl-chi-mia-2026-12-13-1",
+      "yes_mid": 0.08,
+      "volume": null,
+      "liquidity": null,
+      "close_time": "2026-12-13T00:00:00Z",
+      "status": "active",
+      "watch_reason": "Polymarket live NFL game market, current yes 8c."
+    },
+    {
+      "watch_rank": 10,
+      "snapshot_ts": "2026-12-02T13:25:38Z",
+      "venue": "polymarket",
+      "market_id": "poly-us-sports-nfl-nfl-chi-mia-2026-12-13-0",
+      "ticker": "sports-nfl-nfl-chi-mia-2026-12-13-0",
+      "title": "Will CHI Bears win the CHI Bears vs MIA Dolphins Pro Football game? | CHI Bears",
+      "league": "nfl",
+      "sport_family": "football",
+      "series_ticker": null,
+      "event_ticker": "sports-nfl-nfl-chi-mia-2026-12-13-0",
+      "yes_mid": 0.92,
+      "volume": null,
+      "liquidity": null,
+      "close_time": "2026-12-13T00:00:00Z",
+      "status": "active",
+      "watch_reason": "Polymarket live NFL game market, current yes 92c."
     }
   ],
   "watched_markets_nfl": [
     {
       "watch_rank": 1,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-min-ne-2026-12-10-1",
       "ticker": "sports-nfl-nfl-min-ne-2026-12-10-1",
@@ -213,7 +213,7 @@
     },
     {
       "watch_rank": 2,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-min-ne-2026-12-10-0",
       "ticker": "sports-nfl-nfl-min-ne-2026-12-10-0",
@@ -231,7 +231,7 @@
     },
     {
       "watch_rank": 5,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-den-nyj-2026-12-13-1",
       "ticker": "sports-nfl-nfl-den-nyj-2026-12-13-1",
@@ -249,7 +249,7 @@
     },
     {
       "watch_rank": 6,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-den-nyj-2026-12-13-0",
       "ticker": "sports-nfl-nfl-den-nyj-2026-12-13-0",
@@ -258,36 +258,36 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-nfl-nfl-den-nyj-2026-12-13-0",
-      "yes_mid": 0.64,
+      "yes_mid": 0.62,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-13T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 64c."
+      "watch_reason": "Polymarket live NFL game market, current yes 62c."
     },
     {
       "watch_rank": 7,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
-      "market_id": "poly-us-sports-nfl-nfl-chi-mia-2026-12-13-1",
-      "ticker": "sports-nfl-nfl-chi-mia-2026-12-13-1",
-      "title": "Will MIA Dolphins win the CHI Bears vs MIA Dolphins Pro Football game? | MIA Dolphins",
+      "market_id": "poly-us-sports-nfl-nfl-kc-cin-2026-12-13-1",
+      "ticker": "sports-nfl-nfl-kc-cin-2026-12-13-1",
+      "title": "Will CIN Bengals win the KC Chiefs vs CIN Bengals Pro Football game? | CIN Bengals",
       "league": "nfl",
       "sport_family": "football",
       "series_ticker": null,
-      "event_ticker": "sports-nfl-nfl-chi-mia-2026-12-13-1",
-      "yes_mid": 0.08,
+      "event_ticker": "sports-nfl-nfl-kc-cin-2026-12-13-1",
+      "yes_mid": 0.52,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-13T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NFL game market, current yes 8c."
+      "watch_reason": "Polymarket live NFL game market, current yes 52c."
     }
   ],
   "watched_markets_ncaaf": [
     {
       "watch_rank": 3,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-navy-army-2026-12-12-1",
       "ticker": "sports-cfb-cfb-navy-army-2026-12-12-1",
@@ -305,7 +305,7 @@
     },
     {
       "watch_rank": 4,
-      "snapshot_ts": "2026-12-02T06:45:41Z",
+      "snapshot_ts": "2026-12-02T13:25:38Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-navy-army-2026-12-12-0",
       "ticker": "sports-cfb-cfb-navy-army-2026-12-12-0",
@@ -314,12 +314,12 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-cfb-cfb-navy-army-2026-12-12-0",
-      "yes_mid": 0.5,
+      "yes_mid": 0.48,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-12T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NCAAF game market, current yes 50c."
+      "watch_reason": "Polymarket live NCAAF game market, current yes 48c."
     }
   ],
   "daily_card": null
