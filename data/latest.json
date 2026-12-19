@@ -1,5 +1,5 @@
 {
-  "snapshot_ts": "2026-12-19T16:20:35Z",
+  "snapshot_ts": "2026-12-19T22:41:57Z",
   "focus_sport_family": "football",
   "include_baseball": false,
   "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2026-12-19/normalized.jsonl",
@@ -13,7 +13,7 @@
   "watched_markets": [
     {
       "watch_rank": 1,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "4567029",
       "ticker": "scorigami-in-week-16-of-the-2026-27-nfl-season",
@@ -31,7 +31,7 @@
     },
     {
       "watch_rank": 2,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "4567030",
       "ticker": "scorigami-in-week-17-of-the-2026-27-nfl-season",
@@ -49,7 +49,7 @@
     },
     {
       "watch_rank": 3,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "4567028",
       "ticker": "scorigami-in-week-15-of-the-2026-27-nfl-season",
@@ -60,14 +60,14 @@
       "event_ticker": "scorigami-in-week-15-of-the-2026-27-nfl-season",
       "yes_mid": 0.47,
       "volume": 1198.094286,
-      "liquidity": 12.14,
+      "liquidity": 8.54,
       "close_time": "2026-12-22",
       "status": "active",
       "watch_reason": "Polymarket NFL market being monitored, current yes 47c."
     },
     {
       "watch_rank": 4,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-wyom-tulane-2026-12-24-0",
       "ticker": "sports-cfb-cfb-wyom-tulane-2026-12-24-0",
@@ -85,7 +85,7 @@
     },
     {
       "watch_rank": 5,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-wmich-txst-2026-12-21-0",
       "ticker": "sports-cfb-cfb-wmich-txst-2026-12-21-0",
@@ -103,7 +103,7 @@
     },
     {
       "watch_rank": 6,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-arzst-wash-2026-12-22-1",
       "ticker": "sports-cfb-cfb-arzst-wash-2026-12-22-1",
@@ -121,7 +121,7 @@
     },
     {
       "watch_rank": 7,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-atl-was-2026-12-20-1",
       "ticker": "sports-nfl-nfl-atl-was-2026-12-20-1",
@@ -139,7 +139,7 @@
     },
     {
       "watch_rank": 8,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-vir-nw-2026-12-26-0",
       "ticker": "sports-cfb-cfb-vir-nw-2026-12-26-0",
@@ -148,16 +148,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-cfb-cfb-vir-nw-2026-12-26-0",
-      "yes_mid": 0.43,
+      "yes_mid": 0.44,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-26T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NCAAF game market, current yes 43c."
+      "watch_reason": "Polymarket live NCAAF game market, current yes 44c."
     },
     {
       "watch_rank": 9,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-utsa-airf-2026-12-23-0",
       "ticker": "sports-cfb-cfb-utsa-airf-2026-12-23-0",
@@ -166,16 +166,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-cfb-cfb-utsa-airf-2026-12-23-0",
-      "yes_mid": 0.26,
+      "yes_mid": 0.28,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-23T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NCAAF game market, current yes 26c."
+      "watch_reason": "Polymarket live NCAAF game market, current yes 28c."
     },
     {
       "watch_rank": 10,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-sdst-unlv-2026-12-24-1",
       "ticker": "sports-cfb-cfb-sdst-unlv-2026-12-24-1",
@@ -195,7 +195,7 @@
   "watched_markets_nfl": [
     {
       "watch_rank": 1,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "4567029",
       "ticker": "scorigami-in-week-16-of-the-2026-27-nfl-season",
@@ -213,7 +213,7 @@
     },
     {
       "watch_rank": 2,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "4567030",
       "ticker": "scorigami-in-week-17-of-the-2026-27-nfl-season",
@@ -231,7 +231,7 @@
     },
     {
       "watch_rank": 3,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "4567028",
       "ticker": "scorigami-in-week-15-of-the-2026-27-nfl-season",
@@ -242,14 +242,14 @@
       "event_ticker": "scorigami-in-week-15-of-the-2026-27-nfl-season",
       "yes_mid": 0.47,
       "volume": 1198.094286,
-      "liquidity": 12.14,
+      "liquidity": 8.54,
       "close_time": "2026-12-22",
       "status": "active",
       "watch_reason": "Polymarket NFL market being monitored, current yes 47c."
     },
     {
       "watch_rank": 7,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-nfl-nfl-atl-was-2026-12-20-1",
       "ticker": "sports-nfl-nfl-atl-was-2026-12-20-1",
@@ -269,7 +269,7 @@
   "watched_markets_ncaaf": [
     {
       "watch_rank": 4,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-wyom-tulane-2026-12-24-0",
       "ticker": "sports-cfb-cfb-wyom-tulane-2026-12-24-0",
@@ -287,7 +287,7 @@
     },
     {
       "watch_rank": 5,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-wmich-txst-2026-12-21-0",
       "ticker": "sports-cfb-cfb-wmich-txst-2026-12-21-0",
@@ -305,7 +305,7 @@
     },
     {
       "watch_rank": 6,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-arzst-wash-2026-12-22-1",
       "ticker": "sports-cfb-cfb-arzst-wash-2026-12-22-1",
@@ -323,7 +323,7 @@
     },
     {
       "watch_rank": 8,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-vir-nw-2026-12-26-0",
       "ticker": "sports-cfb-cfb-vir-nw-2026-12-26-0",
@@ -332,16 +332,16 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-cfb-cfb-vir-nw-2026-12-26-0",
-      "yes_mid": 0.43,
+      "yes_mid": 0.44,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-26T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NCAAF game market, current yes 43c."
+      "watch_reason": "Polymarket live NCAAF game market, current yes 44c."
     },
     {
       "watch_rank": 9,
-      "snapshot_ts": "2026-12-19T16:20:10Z",
+      "snapshot_ts": "2026-12-19T22:41:26Z",
       "venue": "polymarket",
       "market_id": "poly-us-sports-cfb-cfb-utsa-airf-2026-12-23-0",
       "ticker": "sports-cfb-cfb-utsa-airf-2026-12-23-0",
@@ -350,12 +350,12 @@
       "sport_family": "football",
       "series_ticker": null,
       "event_ticker": "sports-cfb-cfb-utsa-airf-2026-12-23-0",
-      "yes_mid": 0.26,
+      "yes_mid": 0.28,
       "volume": null,
       "liquidity": null,
       "close_time": "2026-12-23T00:00:00Z",
       "status": "active",
-      "watch_reason": "Polymarket live NCAAF game market, current yes 26c."
+      "watch_reason": "Polymarket live NCAAF game market, current yes 28c."
     }
   ],
   "daily_card": null
