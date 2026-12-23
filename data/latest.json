@@ -1,8 +1,8 @@
 {
-  "snapshot_ts": "2026-12-22T21:12:16Z",
+  "snapshot_ts": "2026-12-23T04:13:30Z",
   "focus_sport_family": "football",
   "include_baseball": false,
-  "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2026-12-22/normalized.jsonl",
+  "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2026-12-23/normalized.jsonl",
   "count": 2,
   "top_discrepancies": [
     {
