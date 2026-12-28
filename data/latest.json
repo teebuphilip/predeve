@@ -1,8 +1,8 @@
 {
-  "snapshot_ts": "2026-12-27T23:25:19Z",
+  "snapshot_ts": "2026-12-28T04:02:47Z",
   "focus_sport_family": "football",
   "include_baseball": false,
-  "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2026-12-27/normalized.jsonl",
+  "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2026-12-28/normalized.jsonl",
   "count": 2,
   "top_discrepancies": [
     {
@@ -489,24 +489,6 @@
       "watch_rank": 1,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
-      "market_id": "1448129",
-      "ticker": "pro-football-undefeated-regular-season",
-      "title": "Pro Football: Undefeated Regular Season",
-      "league": "nfl",
-      "sport_family": "football",
-      "series_ticker": null,
-      "event_ticker": "pro-football-undefeated-regular-season",
-      "yes_mid": 0.085,
-      "volume": 358.633956,
-      "liquidity": 47984.0843,
-      "close_time": "2027-01-04",
-      "status": "active",
-      "watch_reason": "Polymarket NFL market being monitored, current yes 8c."
-    },
-    {
-      "watch_rank": 2,
-      "snapshot_ts": "2026-08-11T03:48:32Z",
-      "venue": "polymarket",
       "market_id": "3005787",
       "ticker": "will-baltimore-ravens-finish-the-2026-27-nfl-regular-season-with-the-most-rushing-yards-20260716001413698",
       "title": "Will Baltimore Ravens finish the 2026-27 NFL regular season with the most rushing yards?",
@@ -522,7 +504,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 20c."
     },
     {
-      "watch_rank": 3,
+      "watch_rank": 2,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3005737",
@@ -540,7 +522,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 12c."
     },
     {
-      "watch_rank": 4,
+      "watch_rank": 3,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3004928",
@@ -558,7 +540,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 10c."
     },
     {
-      "watch_rank": 5,
+      "watch_rank": 4,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3004999",
@@ -576,7 +558,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 12c."
     },
     {
-      "watch_rank": 6,
+      "watch_rank": 5,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3005093",
@@ -594,7 +576,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 12c."
     },
     {
-      "watch_rank": 7,
+      "watch_rank": 6,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3005097",
@@ -612,7 +594,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 17c."
     },
     {
-      "watch_rank": 8,
+      "watch_rank": 7,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3005477",
@@ -630,7 +612,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 8c."
     },
     {
-      "watch_rank": 9,
+      "watch_rank": 8,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3005479",
@@ -648,7 +630,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 10c."
     },
     {
-      "watch_rank": 10,
+      "watch_rank": 9,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3005783",
@@ -664,29 +646,29 @@
       "close_time": "2027-01-12",
       "status": "active",
       "watch_reason": "Polymarket NFL market being monitored, current yes 14c."
+    },
+    {
+      "watch_rank": 10,
+      "snapshot_ts": "2026-08-11T03:48:32Z",
+      "venue": "polymarket",
+      "market_id": "3005483",
+      "ticker": "will-nik-bonitto-finish-the-2026-27-nfl-regular-season-with-the-most-sacks-20260715213646523",
+      "title": "Will Nik Bonitto finish the 2026-27 NFL regular season with the most sacks?",
+      "league": "nfl",
+      "sport_family": "football",
+      "series_ticker": null,
+      "event_ticker": "will-nik-bonitto-finish-the-2026-27-nfl-regular-season-with-the-most-sacks-20260715213646523",
+      "yes_mid": 0.06,
+      "volume": null,
+      "liquidity": 3716.3517,
+      "close_time": "2027-01-12",
+      "status": "active",
+      "watch_reason": "Polymarket NFL market being monitored, current yes 6c."
     }
   ],
   "watched_markets_nfl": [
     {
       "watch_rank": 1,
-      "snapshot_ts": "2026-08-11T03:48:32Z",
-      "venue": "polymarket",
-      "market_id": "1448129",
-      "ticker": "pro-football-undefeated-regular-season",
-      "title": "Pro Football: Undefeated Regular Season",
-      "league": "nfl",
-      "sport_family": "football",
-      "series_ticker": null,
-      "event_ticker": "pro-football-undefeated-regular-season",
-      "yes_mid": 0.085,
-      "volume": 358.633956,
-      "liquidity": 47984.0843,
-      "close_time": "2027-01-04",
-      "status": "active",
-      "watch_reason": "Polymarket NFL market being monitored, current yes 8c."
-    },
-    {
-      "watch_rank": 2,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3005787",
@@ -704,7 +686,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 20c."
     },
     {
-      "watch_rank": 3,
+      "watch_rank": 2,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3005737",
@@ -722,7 +704,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 12c."
     },
     {
-      "watch_rank": 4,
+      "watch_rank": 3,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3004928",
@@ -740,7 +722,7 @@
       "watch_reason": "Polymarket NFL market being monitored, current yes 10c."
     },
     {
-      "watch_rank": 5,
+      "watch_rank": 4,
       "snapshot_ts": "2026-08-11T03:48:32Z",
       "venue": "polymarket",
       "market_id": "3004999",
@@ -753,6 +735,24 @@
       "yes_mid": 0.125,
       "volume": 4105.76,
       "liquidity": 1612.1172,
+      "close_time": "2027-01-12",
+      "status": "active",
+      "watch_reason": "Polymarket NFL market being monitored, current yes 12c."
+    },
+    {
+      "watch_rank": 5,
+      "snapshot_ts": "2026-08-11T03:48:32Z",
+      "venue": "polymarket",
+      "market_id": "3005093",
+      "ticker": "will-jonathan-taylor-finish-the-2026-27-nfl-regular-season-with-the-most-scrimmage-touchdowns-20260715212820926",
+      "title": "Will Jonathan Taylor finish the 2026-27 NFL regular season with the most scrimmage touchdowns?",
+      "league": "nfl",
+      "sport_family": "football",
+      "series_ticker": null,
+      "event_ticker": "will-jonathan-taylor-finish-the-2026-27-nfl-regular-season-with-the-most-scrimmage-touchdowns-20260715212820926",
+      "yes_mid": 0.125,
+      "volume": 1672.4499999999998,
+      "liquidity": 3496.1478,
       "close_time": "2027-01-12",
       "status": "active",
       "watch_reason": "Polymarket NFL market being monitored, current yes 12c."
