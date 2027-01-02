@@ -1,8 +1,8 @@
 {
-  "snapshot_ts": "2027-01-01T21:55:06Z",
+  "snapshot_ts": "2027-01-02T04:16:04Z",
   "focus_sport_family": "football",
   "include_baseball": false,
-  "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2027-01-01/normalized.jsonl",
+  "input_path": "/home/runner/work/poly-kalshi-overlap/poly-kalshi-overlap/data/markets/2027-01-02/normalized.jsonl",
   "count": 0,
   "top_discrepancies": [],
   "top_discrepancies_nfl": [],
